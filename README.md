@@ -16,7 +16,7 @@
 - 💻 Construo aplicações **full stack**, do backend à interface
 - 📚 Atualmente a aprofundar **React, Node.js e TypeScript**
 - 🎯 Objetivo: atuar como **Full Stack Developer / Software Engineer**, com ambição internacional
-- ⚡ Formação em Web Development (Master D Portugal) + experiência profissional em Angola
+- ⚡ Formação em Web Development (Master D Portugal)
 
 <br>
 
