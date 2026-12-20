@@ -4,7 +4,7 @@
 
 <br />
 
-<a href="https://devnelson.netlify.app"><img src="https://img.shields.io/badge/Portfólio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://devnelson.netlify.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-000000?style=for-the-badge&logo=netlify&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/nelson-geovetty-jaime/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:nelsongeovettyjaime@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
@@ -72,7 +72,7 @@ Tenho interesse no desenvolvimento de aplicações web e na criação de soluç�
 <tr>
 <td width="50%" valign="top">
 
-### 🧺 [LavandariaPro](https://github.com/DevNelson16/LavandariaPro)
+<h3>🧺 <a href="https://github.com/DevNelson16/LavandariaPro">LavandariaPro</a></h3>
 
 Sistema de gestão para empresas de lavandaria.
 
@@ -83,7 +83,7 @@ Inclui gestão de clientes, encomendas, serviços, pagamentos, funcionários e a
 </td>
 <td width="50%" valign="top">
 
-### 🎟️ [EventHub](https://github.com/DevNelson16/eventhub)
+<h3>🎟️ <a href="https://github.com/DevNelson16/eventhub">EventHub</a></h3>
 
 Plataforma de gestão de eventos e venda de bilhetes.
 
@@ -97,7 +97,7 @@ Inclui registo de utilizadores, carrinho de compras, checkout, histórico de com
 <tr>
 <td width="50%" valign="top">
 
-### 🚗 [CarsOnline](https://github.com/DevNelson16/carsonline)
+<h3>🚗 <a href="https://github.com/DevNelson16/carsonline">CarsOnline</a></h3>
 
 Plataforma de venda de automóveis com pesquisa assistida por inteligência artificial.
 
@@ -108,7 +108,7 @@ Frontend desenvolvido em React e TypeScript, integrado com backend próprio.
 </td>
 <td width="50%" valign="top">
 
-### 💼 [Portfólio Pessoal](https://devnelson.netlify.app)
+<h3>💼 <a href="https://devnelson.netlify.app">Portfólio Pessoal</a></h3>
 
 Website pessoal para apresentar os meus projetos, competências técnicas, formação e percurso profissional.
 
@@ -130,6 +130,7 @@ Curso: Web Development
 - Classificação final: **86%**.
 - Data de emissão: 10 de dezembro de 2026.
 - Número do diploma: 069/2026.
+- 📄 <a href="Diploma_MasterD.pdf">Consultar diploma Master.D (PDF)</a>.
 
 ---
 
